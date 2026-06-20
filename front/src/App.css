@@ -1,0 +1,737 @@
+.App {
+  text-align: center;
+}
+
+.App-header{
+  height: 10vh;
+  width: 100%;
+  background-color: #32373B;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.App-header .link {
+  text-decoration: none;
+}
+
+.App-header h1 {
+  padding: 0;
+  margin: 0;
+  color: white;
+  transition: 0.5s;
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.App-header .link:hover h1 {
+  color: grey;
+}
+
+.App-header img {
+  width: 3vh;
+  height: 3vh;
+  position: absolute;
+  right: 10px;
+  padding: 5px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  border-radius: 100%;
+}
+
+.App-header img:hover {
+  border-radius: 100%;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.Header-buttons{
+  position: absolute;
+  right: 3vw;
+}
+
+button{
+  border: none;
+  background-color: transparent;
+  color: white;
+}
+
+button:hover{
+  color: grey;
+  transition: 0.5s;
+}
+
+.App-main{
+  height: 85vh;
+  width: 100%;
+  background-color: #FFFFFF;
+  padding: 0;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  position: relative;
+}
+
+.App-footer{
+  height: 5vh;
+  width: 100%;
+  background-color: #399E5A;
+  position: fixed;
+  bottom: 0;
+}
+
+h2{
+  color: black;
+}
+
+.Reminder{
+  text-align: left;
+}
+
+.Reminder h2{
+  margin-left: 1vw;
+}
+
+.Reminder img{
+  width: 3vw;
+  height: 3vw;
+}
+
+.ReminderUser {
+  border-bottom: #000000 solid 1px;
+  display: flex;
+}
+
+.ReminderTextarea {
+  display: grid;
+  margin-top: 5vh;
+  place-items: center;
+}
+
+.ReminderTextarea textarea {
+  width: 40vw;
+  height: 30vh;
+  resize: none;
+}
+
+.DaysRow {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.DaysContainer legend {
+  text-align: center;
+}
+
+.DaysRow input[type="checkbox"] {
+  display: none;
+}
+
+.DaysRow label {
+  display: inline-block;
+  padding: 8px 15px;
+  border: 2px solid #399E5A;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #399E5A;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.DaysRow input[type="checkbox"]:checked + label {
+  background-color: #399E5A;
+  color: white;
+}
+
+.DaysRow label:hover {
+  background-color: #f0fdf4;
+}
+
+.DaysContainer {
+  border: none;
+  margin-top: 20px;
+}
+
+.TimeRow {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.TimeRow label {
+  font-weight: bold;
+  color: #32373B;
+  font-size: 0.9rem;
+}
+
+.TimeRow input[type="time"] {
+  padding: 10px;
+  border: 2px solid #399E5A;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1.1rem;
+  color: #32373B;
+  outline: none;
+  cursor: pointer;
+}
+
+.TimeRow input[type="time"]:focus {
+  background-color: #f0fdf4;
+  border-color: #2d7a46;
+}
+
+.FormButtons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.FormButtons button {
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  border: none;
+}
+
+.FormButtons button:hover {
+  opacity: 0.8;
+  color: white;
+}
+
+.btn-save {
+  background-color: #399E5A;
+  color: white;
+}
+
+.btn-back {
+  background-color: #32373B;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.Login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  background-color: white;
+}
+
+.Login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 350px;
+}
+
+.Input-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.Input-group label {
+  margin-bottom: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: left;
+  padding-left: 5px;
+}
+
+.Input-group input {
+  background-color: #4A5557;
+  border: none;
+  border-radius: 8px;
+  height: 45px;
+  padding: 0 15px;
+  color: white;
+  font-size: 16px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.Login-submit {
+  width: 100%;
+  height: 55px;
+  background-color: #D9D9D9;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  color: #000;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.Login-submit:hover {
+  background-color: #cccccc;
+}
+
+.Login-footer {
+  margin-top: 30px;
+}
+
+.Login-footer a {
+  color: #000;
+  text-decoration: none;
+  font-size: 13px;
+  font-family: Arial, sans-serif;
+}
+
+.Login-footer a:hover {
+  text-decoration: underline;
+}
+
+.Login-footer a {
+  color: #399E5A;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.Login-footer a:hover {
+  text-decoration: underline;
+}
+
+.Signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 85vh;
+  background-color: white;
+}
+
+.Signup-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 350px;
+}
+
+.Input-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.Input-group label {
+  margin-bottom: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: left;
+  padding-left: 5px;
+}
+
+.Input-group input {
+  background-color: #4A5557;
+  border: none;
+  border-radius: 8px;
+  height: 45px;
+  padding: 0 15px;
+  color: white;
+  font-size: 16px;
+}
+
+.Signup-submit {
+  width: 100%;
+  height: 55px;
+  background-color: #D9D9D9;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.Signup-submit:hover {
+  background-color: #cccccc;
+}
+
+.Signup-footer {
+  margin-top: 25px;
+  font-size: 13px;
+  font-family: Arial, sans-serif;
+}
+
+.Signup-footer a {
+  color: #399E5A;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.Signup-footer a:hover {
+  text-decoration: underline;
+}
+
+.side-bar {
+  width: 15%;
+  border-right: 1px solid #399E5A;
+  background-color: #f9f9f9;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.side-bar ul {
+  margin: 0;
+  padding: 20px 0;
+  list-style-type: none;
+}
+
+.side-bar .item {
+  padding: 10px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.side-bar .item:hover {
+  background-color: #f0fdf4;
+}
+
+.side-bar .link{
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-display {
+  flex-grow: 1;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.Cards-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 5vh;
+}
+
+.Cards-list {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+  padding: 30px;
+}
+
+.Training-card {
+  background-color: #EBEBEB;
+  border-radius: 40px;
+  padding: 30px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 400px;
+}
+
+.btn-check{
+  color: #399E5A;
+  font-weight: bold;
+  padding-top: 2vh;
+}
+
+.Database-container {
+  width: 90%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Product-table tbody tr:hover {
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.Product-table thead tr {
+  background-color: transparent;
+}
+
+.Product-table thead tr:hover {
+  background-color: transparent !important;
+}
+
+.Database-container h2 {
+  margin-bottom: 30px;
+  font-weight: normal;
+}
+
+.Product-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+  font-family: sans-serif;
+}
+
+.Product-table th {
+  font-size: 1.2rem;
+  padding: 15px;
+  border-bottom: 2px solid #ddd;
+  text-align: center;
+}
+
+.Product-table td {
+  padding: 12px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.Database-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.Pagination {
+  color: #666;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Refresh-icon {
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.Search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #D9D9D9;
+  padding: 10px 25px;
+  border-radius: 30px;
+  width: 300px;
+}
+
+.Search-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.Search-icon {
+  font-size: 1.1rem;
+}
+
+.Exercise-container-table {
+  width: 95%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+}
+
+.Exercise-container-table h2 {
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.Exercise-search-table {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 8px 20px;
+  border-radius: 25px;
+  width: 350px;
+  margin-bottom: 30px;
+  align-self: flex-end;
+}
+
+.Exercise-search-table input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.Exercise-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.Exercise-table th {
+  text-align: left;
+  padding: 15px;
+  border-bottom: 2px solid #ddd;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.Exercise-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 1rem;
+}
+
+.video-btn {
+  display: inline-block;
+  padding: 6px 15px;
+  background-color: #32373B;
+  color: white !important;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.video-btn:hover {
+  background-color: #399E5A;
+}
+
+.Exercise-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.category-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.category-badge.cardio {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.category-badge.siłowe {
+  background-color: #fce4ec;
+  color: #c2185b;
+}
+
+.category-badge.crossfit {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.Exercise-table th, .Exercise-table td {
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.Exercise-table td:last-child {
+  text-align: center;
+}
+
+.Training-details-container {
+  display: flex;
+  width: 100%;
+  min-height: 90vh;
+  align-items: stretch;
+}
+
+.Details-info-section {
+  width: 30%;
+  background-color: #F5F5F5;
+  padding: 60px 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.Info-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #399E5A;
+  padding-bottom: 10px;
+}
+
+.Info-stats {
+  margin: 30px 0;
+}
+
+.stat-item {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.start-training-btn {
+  width: 100%;
+  background-color: #399E5A;
+  color: white !important;
+  padding: 15px;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Details-table-section {
+  width: 70%;
+  background-color: white;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Details-table {
+  width: 90%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+.Details-table th {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 2px solid #399E5A;
+  font-size: 1.2rem;
+}
+
+.Details-table td {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.btn-back {
+  background-color: #D9D9D9;
+  color: #333;
+  padding: 12px 40px;
+  border-radius: 25px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.btn-back:hover {
+  background-color: #c0c0c0;
+}
